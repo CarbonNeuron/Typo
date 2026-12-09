@@ -4,10 +4,10 @@ Typo rearranges letters within words to generate test prompts for LLMs. It prese
 
 ## Install system-wide on Linux
 
-Build with the .NET 10 SDK and an authenticated GitHub CLI. These commands target 64-bit Intel and AMD systems. On 64-bit ARM, replace each `linux-x64` with `linux-arm64`.
+Build with Git and the .NET 10 SDK. These commands target 64-bit Intel and AMD systems. On 64-bit ARM, replace each `linux-x64` with `linux-arm64`.
 
 ```bash
-gh repo clone CarbonNeuron/Typo
+git clone https://github.com/CarbonNeuron/Typo.git
 cd Typo
 dotnet publish -c Release -r linux-x64 --self-contained true \
   -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true \
